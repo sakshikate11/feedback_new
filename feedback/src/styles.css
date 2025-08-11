@@ -1,0 +1,55 @@
+:root{
+  --bg:#0b1017;--panel:#121a24;--muted:#8aa1b1;--text:#e9f1f7;--brand:#4f8cff;--card-border:1px solid rgba(255,255,255,.06);--radius:12px
+}
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:radial-gradient(1200px 600px at 80% -10%, #1b2740 0%, rgba(27,39,64,0) 60%), var(--bg);color:var(--text)}
+.container{max-width:1100px;margin:0 auto;padding:20px}
+.small{font-size:12px}.muted{color:var(--muted)}
+.app-header{position:sticky;top:0;background:rgba(11,16,23,.8);backdrop-filter:saturate(120%) blur(8px);border-bottom:var(--card-border);z-index:10}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.header-inner h1{font-size:20px;margin:0}
+.tabs{display:flex;gap:8px}
+.tab{background:transparent;border:var(--card-border);color:var(--text);padding:8px 12px;border-radius:999px;text-decoration:none}
+.tab.active{background:var(--brand);border-color:transparent}
+.grid.two-cols{display:grid;grid-template-columns:280px 1fr;gap:20px}
+.admin-grid{display:grid;gap:20px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.admin-grid .wide{grid-column:1 / -1}
+.card{background:var(--panel);border:var(--card-border);border-radius:var(--radius);padding:16px}
+.card-title{margin:0 0 10px 0}
+.card-title-row{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.product-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.product-list button{width:100%;text-align:left;background:#0e1520;border:var(--card-border);color:var(--text);padding:10px 12px;border-radius:10px;cursor:pointer}
+.product-list button.active{outline:2px solid var(--brand)}
+.product-header{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.product-flags{display:flex;gap:8px;flex-wrap:wrap}
+.flag{padding:4px 8px;border-radius:999px;font-size:12px;border:1px solid rgba(255,255,255,.12)}
+.flag.ok{background:rgba(0,195,137,.12);border-color:rgba(0,195,137,.35)}
+.flag.danger{background:rgba(255,107,107,.12);border-color:rgba(255,107,107,.35)}
+.rating-input{display:flex;gap:6px;font-size:26px;user-select:none}
+.rating-star{cursor:pointer;color:#2c3d5a}
+.rating-star.selected{color:#ffcc48;text-shadow:0 0 12px rgba(255,204,72,.35)}
+.field{display:block;margin:12px 0}
+.label{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}
+textarea{width:100%;background:#0e1520;border:var(--card-border);border-radius:10px;color:var(--text);padding:10px;resize:vertical}
+.primary{background:var(--brand);color:white;border:none;border-radius:10px;padding:10px 14px;cursor:pointer}
+.select{background:#0e1520;color:var(--text);border:var(--card-border);border-radius:10px;padding:8px 10px}
+.action-row{display:flex;align-items:center;gap:12px}
+.tag-options{display:flex;gap:8px;flex-wrap:wrap}
+.tag{border:var(--card-border);background:#0e1520;color:var(--text);padding:6px 10px;border-radius:999px;font-size:12px;cursor:pointer}
+.tag.active{background:rgba(79,140,255,.18);border-color:rgba(79,140,255,.5)}
+.reviews-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.review{padding:12px;border:var(--card-border);border-radius:10px;background:#0e1520}
+.review-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.stars{color:#ffcc48}
+.thumbs{display:flex;gap:6px}
+.thumb{background:#0b121d;border:var(--card-border);color:var(--muted);padding:6px 8px;border-radius:8px;cursor:pointer}
+.table{width:100%;border-collapse:separate;border-spacing:0}
+.table th,.table td{border-bottom:var(--card-border);padding:10px;text-align:left;vertical-align:top}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.kpi{background:#0e1520;border:var(--card-border);border-radius:10px;padding:12px}
+.kpi-label{font-size:12px;color:var(--muted)}
+.kpi-value{font-size:22px;font-weight:700}
+@media (max-width:900px){.grid.two-cols{grid-template-columns:1fr}.admin-grid{grid-template-columns:1fr}}
+
+
